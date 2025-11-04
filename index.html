@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Horoscope</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Daily Horoscope ✨</h1>
+            <p class="subtitle">Discover what the stars have in store for you today</p>
+        </header>
+
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="star-sign">Find Your Sign</button>
+            <button class="tab-btn" data-tab="horoscope">Daily Horoscope</button>
+        </nav>
+
+        <main>
+            <!-- Daily Horoscope Tab -->
+            <div id="horoscope-tab" class="tab-content">
+            <div class="horoscope-form">
+                <label for="zodiac-sign">Select your zodiac sign:</label>
+                <select id="zodiac-sign" name="zodiac-sign">
+                    <option value="">Choose your sign...</option>
+                    <option value="aries">♈ Aries (Mar 21 - Apr 19)</option>
+                    <option value="taurus">♉ Taurus (Apr 20 - May 20)</option>
+                    <option value="gemini">♊ Gemini (May 21 - Jun 20)</option>
+                    <option value="cancer">♋ Cancer (Jun 21 - Jul 22)</option>
+                    <option value="leo">♌ Leo (Jul 23 - Aug 22)</option>
+                    <option value="virgo">♍ Virgo (Aug 23 - Sep 22)</option>
+                    <option value="libra">♎ Libra (Sep 23 - Oct 22)</option>
+                    <option value="scorpio">♏ Scorpio (Oct 23 - Nov 21)</option>
+                    <option value="sagittarius">♐ Sagittarius (Nov 22 - Dec 21)</option>
+                    <option value="capricorn">♑ Capricorn (Dec 22 - Jan 19)</option>
+                    <option value="aquarius">♒ Aquarius (Jan 20 - Feb 18)</option>
+                    <option value="pisces">♓ Pisces (Feb 19 - Mar 20)</option>
+                </select>
+                <button id="get-horoscope" class="btn-primary">Get My Horoscope</button>
+            </div>
+
+            <div id="horoscope-result" class="horoscope-result hidden">
+                <div class="result-header">
+                    <h2 id="sign-name"></h2>
+                    <p class="date" id="current-date"></p>
+                </div>
+                <div class="result-content">
+                    <p id="horoscope-text"></p>
+                </div>
+                <button id="new-horoscope" class="btn-secondary">Get Another Reading</button>
+            </div>
+            </div>
+
+            <!-- Star Sign Finder Tab -->
+            <div id="star-sign-tab" class="tab-content active">
+                <div class="birthday-form">
+                    <label for="birthday">Enter your birthday:</label>
+                    <input type="date" id="birthday" name="birthday" class="date-input">
+                    <button id="find-sign" class="btn-primary">Discover My Sign</button>
+                </div>
+
+                <div id="sign-result" class="sign-result hidden">
+                    <div class="result-header">
+                        <h2 id="result-sign-name"></h2>
+                        <p class="date-range" id="result-date-range"></p>
+                    </div>
+                    <div class="result-content">
+                        <div class="sign-description">
+                            <h3>About Your Sign</h3>
+                            <p id="sign-description-text"></p>
+                        </div>
+                        <div class="sign-traits">
+                            <h3>Key Traits</h3>
+                            <ul id="sign-traits-list"></ul>
+                        </div>
+                        <div class="sign-element">
+                            <p><strong>Element:</strong> <span id="sign-element"></span></p>
+                            <p><strong>Ruling Planet:</strong> <span id="sign-planet"></span></p>
+                            <p><strong>Quality:</strong> <span id="sign-quality"></span></p>
+                        </div>
+                    </div>
+                    <button id="new-sign-search" class="btn-secondary">Search Another Birthday</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>⭐ Remember: The stars may guide, but you create your destiny ⭐</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
